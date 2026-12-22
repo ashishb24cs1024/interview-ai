@@ -10,7 +10,8 @@ async function connectToDB() {
         console.log("Connected to Database")
     }
     catch (err) {
-        console.log(err)
+        console.error("MongoDB connection error:", err)
+        throw err
     }
 }
 
